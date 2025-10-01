@@ -34,6 +34,10 @@ Example output (snippet)
 - 1. West Gate: cost=…s (driver_eta=…s, rider_walk=…s) legal=True, accessible=True, history=0.90
   reasons: driver_eta=…; rider_walk=…; history_penalty=+…; accessible_bonus=-10s
 
+  <img width="1280" height="800" alt="curbside_demo" src="https://github.com/user-attachments/assets/fd74cf3b-c5b1-4bdb-9c5b-950908805ba9" />
+Medium 
+- https://medium.com/@yadavkunal780/curbside-intelligence-how-cab-apps-pick-the-perfect-gate-and-why-it-feels-like-magic-b63a95e8ee66
+
 Notes
 - This is a learning aid, not production routing.
 - For city-scale systems, replace synthetic data with real POIs, curbs, geofences, and map-matching.
